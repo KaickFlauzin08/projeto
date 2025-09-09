@@ -1,0 +1,552 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #171717;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 35px;
+    padding-left: 175px;
+    padding-right: 130px;
+    color: #F9F9F9;
+}
+
+.p-h1 {
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.info-menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hamburger-menu {
+    display: none;
+    cursor: pointer;
+}
+
+.hamburger-menu .bar {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    margin: 6px 0;
+}
+
+.nav-menu p {
+    width: 107px;
+    height: 34px;
+    font-family: 'DM Sans';
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.nav-menu a {
+    font-family: 'DM Sans';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+    color: #F9F9F9;
+}
+
+.info-menu {
+    display: flex;
+    gap: 45px;
+}
+
+/* MAIN DO SOBRE MIM...*/
+.tela-inicial {
+    display: flex;
+    gap: 391px;
+    align-items: center;
+    justify-content: center;
+}
+
+.esquerda {
+    width: 380px;
+    height: 205px;
+    opacity: 1;
+    margin-top: 182.5px;
+    padding-left: 158px;
+}
+
+h1 {
+    width: 280px;
+    height: 94px;
+    opacity: 1;
+    font-family: "DM Sans";
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 0 0 27px;
+    color: #F9F9F9;
+}
+
+.esquerda p {
+    color: #828282;
+    width: 380px;
+    height: 23px;
+    opacity: 1;
+
+    font-family: 'DM Sans';
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.buttons-info {
+    width: 300px;
+    display: flex;
+    gap: 18px;
+    padding-top: 27px;
+}
+
+.button-downl {
+    width: 121px;
+    height: 34px;
+    top: 171px;
+    gap: 8px;
+    opacity: 1;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    color: #171717;
+    background-color: #11A3AE;
+    cursor: pointer;
+    border: none;
+}
+
+.button-contat {
+    color: white;
+    width: 153px;
+    height: 34px;
+    top: 171px;
+    left: 139px;
+    opacity: 1;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    border-width: 1px;
+    border: 1px solid #333333;
+    cursor: pointer;
+}
+
+.direita {
+    padding: 60px;
+}
+
+.direita img {
+    width: 393px;
+    height: 450px;
+    border-radius: 137px;
+    object-fit: cover;
+}
+
+/* SOBRE MIM...*/
+.Sobre-mim {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #F9F9F9;
+    gap: 32px;
+}
+
+h2 {
+    font-family: 'DM Sans';
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.Sobre-mim p {
+    width: 745px;
+    height: 160px;
+    opacity: 1;
+    color: #828282;
+    font-family: 'DM Sans';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.contatos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 32px;
+    gap: 100px;
+}
+
+.contatos p {
+    font-family: 'DM Sans';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #828282;
+}
+
+.contatos img {
+    width: 62px;
+    height: auto;
+}
+
+.informacoes-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/*PROJETOSSS*/
+
+
+.Projetos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding-top: 68px;
+    gap: 30px;
+    padding-left: 150px;
+    padding-right: 151px;
+}
+.titulo-geral{
+    padding-top: 68px;
+    display: flex;
+    justify-content: center;
+}
+.titulo-geral h3{
+    color: #F9F9F9;
+    font-family: 'DM Sans';
+font-weight: 700;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+/*CARDS DO PROJETOSSS*/
+.card {
+background-color: #333333;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    height: 240px;
+
+}
+
+.card-image {
+    width: 100%;
+    height: 130px;
+    opacity: 1;
+    border-width: 1px;
+    background-color: #000;
+    box-sizing: border-box;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+h4{
+    color: white;
+font-family: 'DM Sans';
+font-weight: 500;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+background-color: #00000000;
+}
+.card-content{
+    background-color: #33333300;
+}
+.card-content p {
+    color: #828282;
+font-family: 'DM Sans';
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+background-color: #ffffff00;
+
+}
+
+/*SERVIÇOSSS*/
+.titulo-geral-Ser{
+    padding-top: 127px;
+    padding-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h5{
+    color: #F9F9F9;
+    font-family: 'DM Sans';
+font-weight: 700;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.Servicos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.box-servicos{
+    background-color: #333333;
+    border-radius: 10px;
+width: 350px;
+height: 240px;
+border-bottom: #11A3AE;
+    border-top: #17171700;
+    border-left: #17171700;
+    border-right: #17171700;
+    border-width: 5px;
+    border-style: solid;
+    padding-left: 30px;
+    padding-top: 30px;
+    padding-right: 138px;
+}
+
+.box-servicos img{
+    background-color: #ffffff00;
+    
+}
+.card-info{
+    background-color: #ffffff00;
+    padding-top: 40px;
+}
+.card-info p{
+font-family: 'DM Sans';
+font-weight: 500;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+width: 126px;
+height: 84px;
+opacity: 1;
+color: #828282;
+background-color: #ffffff00;
+}
+
+/*SKILLSSS*/
+.Skills{
+display: flex;
+align-items: center;
+justify-content: center;
+padding-top: 127px;
+padding-bottom: 27px;
+}
+
+h6{
+    font-family: 'DM Sans';
+font-weight: 700;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #F9F9F9;
+}
+
+.box-skill {
+background-color: #ffffff00;
+}
+.SKILLS-MASTER{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+    gap: 51px;
+    padding-left: 137px;
+    padding-right: 148px;
+}
+.skllis-prime{
+ background-color: #333333;
+width: 150px;
+border-radius: 4px;
+height: 150px;
+opacity: 1;
+border-width: 1px;
+    padding-left: 40px;
+    padding-top: 35px;
+    padding-right: 40px;
+    padding-bottom: 35px;
+}
+.box-skill img{
+background-color: #ffffff00;
+}
+
+/*FOOOTERRRRRRRRRRR*/
+
+footer{
+ width: auto;
+height: 60px;
+opacity: 1;
+top: 2724px;
+background-color: #212121;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: 185px;
+}
+
+footer p{
+    color: #F9F9F9;
+    font-family: 'DM Sans';
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+@media  (max-width: 768px) {
+    .nav-menu {
+        align-items: flex-start;
+        padding-left: 24px;
+        padding-right: 60px;
+    }
+
+    .info-menu {
+        display: none;
+        width: 100%;
+        text-align: center;
+        margin-top: 15px;
+    }
+.info-menu.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .info-menu a {
+        margin: 10px 0;
+    }
+
+    .hamburger-menu {
+        display: block;
+        align-self: flex-end; 
+    }
+
+    .direita img{
+        display: none;
+    }
+    .tela-inicial {
+        display: flex;
+        gap: 0;
+        align-items: center;
+        justify-content: center;
+        padding-right: 20px;
+    }
+    .esquerda{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        width: auto;
+        height: 20px;
+    }
+
+    h1{
+        width: auto;
+        padding-right: 10px;
+    }
+    .esquerda p{
+        margin-top: 20px;
+        width: 198px;
+height: 42px;
+top: 137px;
+left: 82px;
+opacity: 1;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+    }
+
+.Sobre-mim{
+padding-top: 160px;
+text-align: center;
+display: flex;
+}
+.Sobre-mim p{
+    width: 327px;
+    height: 160px;
+    font-size: 16px;
+    line-height: 24px;
+}
+.contatos{
+    display: flex;
+    padding-right: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.Projetos{
+    padding-top: 160px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.titulo-geral{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-right: 15px;
+}
+.titulo-geral-Ser{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+text-align: center;
+}
+.Servicos{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Skills{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.SKILLS-MASTER{
+    display: flex;
+width: 700px;
+    height: auto;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    justify-content: center;
+    padding-right: 240px;
+}
+
+}
